@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 500 500">
+    <rect height="500" width="500"
+          rx="15" fill="rgb(10, 10, 250)"/>
+
+    <text x="175" y="250"
+          style="font-size: 250px;"
+          fill="rgb(200, 200, 200)">T</text>
+
+    <text x="75" y="400"
+          style="font-size: 150px;"
+          fill="rgb(200, 200, 200)">Sheep</text>
+
+</svg>

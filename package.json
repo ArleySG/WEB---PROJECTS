@@ -1,0 +1,22 @@
+{
+  "name": "web---projects",
+  "version": "1.0.0",
+  "description": "Hello to all,\r This is negeral project in web, i'm not development this language, but i go use this line how started my workflow in development and got more experience in social environment.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "run": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArleySG/WEB---PROJECTS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ArleySG/WEB---PROJECTS/issues"
+  },
+  "homepage": "https://github.com/ArleySG/WEB---PROJECTS#readme"
+}
