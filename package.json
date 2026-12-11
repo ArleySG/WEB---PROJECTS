@@ -1,5 +1,5 @@
 {
-  "name": "Website-Journail",
+  "name": "web---projects",
   "version": "1.0.0",
   "description": "Hello to all,\r This is negeral project in web, i'm not development this language, but i go use this line how started my workflow in development and got more experience in social environment.",
   "main": "index.js",
@@ -16,7 +16,7 @@
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ArleySG/WEB---PROJECTS/issues"
+    "url": "https://github.com/ArleySG/Website-Journail/issues"
   },
-  "homepage": "https://github.com/ArleySG/WEB---PROJECTS#readme"
+  "homepage": "https://github.com/ArleySG/Website-Journail#readme"
 }
